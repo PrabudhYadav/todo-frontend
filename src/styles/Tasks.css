@@ -1,0 +1,32 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", sans-serif; background: #f0f4ff; }
+.tasks-container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+.tasks-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.tasks-header h2 { font-size: 1.8rem; color: #1e1e2e; }
+.user-info { display: flex; align-items: center; gap: 1rem; color: #555; }
+.logout-btn { padding: 0.5rem 1rem; background: #ef4444; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.task-form { background: white; padding: 1.5rem; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1.5rem; }
+.task-form input, .task-form select { padding: 0.7rem 1rem; border: 2px solid #e2e8f0; border-radius: 8px; font-size: 0.95rem; flex: 1; min-width: 150px; }
+.task-form input:focus, .task-form select:focus { outline: none; border-color: #667eea; }
+.task-form button { padding: 0.7rem 1.5rem; background: linear-gradient(135deg, #667eea, #764ba2); color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.task-form button[type="button"] { background: #e2e8f0; color: #555; }
+.task-list { display: flex; flex-direction: column; gap: 1rem; }
+.no-tasks { text-align: center; color: #999; padding: 2rem; font-size: 1.1rem; }
+.task-card { background: white; padding: 1.2rem 1.5rem; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 4px solid #667eea; transition: transform 0.2s; }
+.task-card:hover { transform: translateY(-2px); }
+.task-card.completed { opacity: 0.6; border-left-color: #22c55e; }
+.task-top { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.5rem; }
+.task-top input[type="checkbox"] { width: 18px; height: 18px; cursor: pointer; }
+.task-title { font-size: 1.05rem; font-weight: 600; color: #1e1e2e; flex: 1; }
+.task-card.completed .task-title { text-decoration: line-through; color: #999; }
+.priority-badge { padding: 0.2rem 0.7rem; border-radius: 20px; color: white; font-size: 0.75rem; font-weight: 700; }
+.task-desc { color: #666; font-size: 0.9rem; margin-bottom: 0.4rem; }
+.task-due { color: #888; font-size: 0.85rem; margin-bottom: 0.6rem; }
+.task-actions { display: flex; gap: 0.5rem; }
+.edit-btn, .delete-btn { padding: 0.4rem 0.9rem; border: none; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+.edit-btn { background: #eff6ff; color: #3b82f6; }
+.delete-btn { background: #fff5f5; color: #ef4444; }
+.pagination { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 1.5rem; }
+.pagination button { padding: 0.5rem 1.2rem; background: white; border: 2px solid #667eea; color: #667eea; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.pagination button:disabled { opacity: 0.4; cursor: not-allowed; }
+.pagination span { color: #555; font-weight: 500; }
